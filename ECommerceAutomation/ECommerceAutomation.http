@@ -1,0 +1,6 @@
+@ECommerceAutomation_HostAddress = http://localhost:5054
+
+GET {{ECommerceAutomation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
